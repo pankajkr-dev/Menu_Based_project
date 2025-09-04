@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+opencv-python>=4.8.0
+psutil>=5.9.0
+pymongo>=4.5.0
+twilio>=8.8.0
+geocoder>=1.38.1
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
